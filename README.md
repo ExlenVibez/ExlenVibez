@@ -72,3 +72,5 @@ Built 14 AI/ML and full-stack projects — custom neural networks, Voice AI agen
 </p>
 
 <!-- Portfolio maintained by Brandon Ochoa -->
+
+<!-- Reviewed for clarity -->
