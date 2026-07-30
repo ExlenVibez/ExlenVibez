@@ -70,3 +70,5 @@ Built 14 AI/ML and full-stack projects — custom neural networks, Voice AI agen
   <img src="https://github-readme-stats.vercel.app/api?username=ExlenVibez&show_icons=true&hide_border=true&count_private=true&theme=default" alt="GitHub Stats" height="150">
   <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=ExlenVibez&layout=compact&hide_border=true&theme=default" alt="Top Languages" height="150">
 </p>
+
+<!-- Portfolio maintained by Brandon Ochoa -->
