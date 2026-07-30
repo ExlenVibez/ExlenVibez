@@ -51,9 +51,4 @@ Software Engineer with a B.S. in Computer Science, focused on building software 
 
 ---
 
-## GitHub Analytics
-
-<p>
-  <img src="https://github-readme-stats.vercel.app/api?username=ExlenVibez&show_icons=true&hide_border=true&count_private=true&theme=dark" alt="Brandon Ochoa's GitHub Stats" height="160">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=ExlenVibez&layout=compact&hide_border=true&count_private=true&theme=dark" alt="Top Languages" height="160">
-</p>
+<sub>📫 Reach me at **bredclient47@outlook.com** · Open to Software Engineering roles.</sub>
