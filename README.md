@@ -10,6 +10,7 @@ Software Engineer with a B.S. in Computer Science, focused on building software 
   <a href="mailto:bredclient47@outlook.com"><img src="https://img.shields.io/badge/Email-Contact-333333?style=flat-square&logo=maildotru&logoColor=white" alt="Email"></a>
 </p>
 
+
 ---
 
 ## Core Expertise
